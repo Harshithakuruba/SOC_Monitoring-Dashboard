@@ -1,0 +1,9 @@
+username,action,status,timestamp
+admin,login,failed,2026-06-23 10:01
+user1,login,success,2026-06-23 10:02
+user2,login,failed,2026-06-23 10:03
+admin,login,failed,2026-06-23 10:04
+user3,login,success,2026-06-23 10:05
+user5,login,failed,2026-06-23 10:06
+user5,login,failed,2026-06-23 10:07
+user5,login,failed,2026-06-23 10:08
